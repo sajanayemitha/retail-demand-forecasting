@@ -1,4 +1,5 @@
 """Central place for paths and column names. Change a path here, nowhere else."""
+"""Configuration file for our project. This file contains paths to data files, model files, and column names used in the project."""
 
 DATA_RAW_PATH = "data/raw/sales.csv"
 DATA_CLEAN_PATH = "data/processed/clean_sales.csv"
